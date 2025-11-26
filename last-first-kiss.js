@@ -7,6 +7,6 @@ export function last(x){
     
 }
 export function kiss(x){
-    return x[x.length-1]+x[0]
+    return [last(x),first(x)]
     
 }
