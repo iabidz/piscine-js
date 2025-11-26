@@ -11,6 +11,6 @@ export function get(x){
     return sourceObject[x]
 }
 export function set(a,b){
-    sourceObject.string[a]=b
+    sourceObject[a]=b
     return b
 }
