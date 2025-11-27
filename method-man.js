@@ -3,7 +3,7 @@ function words(str){
 
 }
 function sentence(str){
-    return str.join(' ')
+    return str.join('')
     
 }
 function yell(str){
