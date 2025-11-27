@@ -12,7 +12,7 @@ const orbitalEarthSeconds=31557600
         neptune:164.79132,
 
     }
-    const earthSeconds=seconds*ordital[planet]
+    const earthSeconds=seconds/ordital[planet]
     const earthYears=earthSeconds/orbitalEarthSeconds
     const dogYears=earthYears*7
     return Number(dogYears.toFixed(2))
@@ -20,3 +20,5 @@ const orbitalEarthSeconds=31557600
 
     
 }
+
+console.log(dogYears('mercury', 2134835688))
