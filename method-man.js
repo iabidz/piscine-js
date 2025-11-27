@@ -1,24 +1,22 @@
-export function words(str){
+function words(str){
     return str.split(' ')
 
 }
-export function sentence(str){
+function sentence(str){
     return str.join(' ')
     
 }
-export function yell(str){
+function yell(str){
     return str.toUpperCase()
     
 }
-export function whisper(str){
+function whisper(str){
     return '*'+str.toLowerCase()+'*'
 
     
 }
-export function capitalize(){
-    return str(0).toUpperCase()+str(1).toLowerCase()
+function capitalize(){
+
+    return str[0].toUpperCase()+str.split(1).toLowerCase()
     
 }
-
-
-console.log(words("hi i a m i lyas"))
