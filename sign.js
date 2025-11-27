@@ -8,3 +8,10 @@ function sign(n){
     }
     
 }
+function sameSign(x,y){
+    if (x*y>0){
+        return true
+    }
+    return false
+
+}
