@@ -7,7 +7,8 @@ function indexOf(array,value,indexFrom=0){
 }
 function lastIndexOf(array,value,indexFrom=array.length-1){
    
-    for (let i=indexFrom;i>0;i--){
+    for (let i=indexFrom;i>=0;i--){
+        console.log(array[i],"===",value)
         if (array[i]===value)return i
     }
     return -1
@@ -18,5 +19,5 @@ function includes(array,value){
     }
     return false
 }
-console.log(lastIndexOf([ 1,2, 3, 4, 5,1, 4, 3, 2, 1], 1,3))
+console.log(lastIndexOf([t, 0, 0, t], t))
 
