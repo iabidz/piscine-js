@@ -1,14 +1,13 @@
-function indexOf(array,value,indexFrom){
-    if (indexFrom<0)indexFrom=0
+function indexOf(array,value,indexFrom=0){
+    
     for (let i=indexFrom;i<array.length;i++){
         if (array[i]===value)return i
     }
     return -1
 }
-function lastIndexOf(array,value,indexFrom){
+function lastIndexOf(array,value,indexFrom=array.length-1){
    
-    if (indexFrom>=array.length)indexFrom=array.length-1
-    for (let i=array.length;i>0;i--){
+    for (let i=indexFrom;i>0;i--){
         if (array[i]===value)return i
     }
     return -1
@@ -19,5 +18,5 @@ function includes(array,value){
     }
     return false
 }
-
+console.log(lastIndexOf([ 1,2, 3, 4, 5,1, 4, 3, 2, 1], 1,3))
 
