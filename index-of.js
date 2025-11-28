@@ -13,7 +13,7 @@ function lastIndexOf(array,value,indexFrom=array.length-1){
     return -1
 }
 function includes(array,value){
-    for (let i=indexFrom;i<array.length;i++){
+    for (let i=0;i<array.length;i++){
         if (array[i]===value)return true
     }
     return false
