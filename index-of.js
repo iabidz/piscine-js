@@ -18,5 +18,4 @@ function includes(array,value){
     }
     return false
 }
-console.log(lastIndexOf([t, 0, 0, t], t, 2))
 
