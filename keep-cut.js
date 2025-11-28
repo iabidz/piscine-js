@@ -20,6 +20,7 @@ function keepLast(str){
     
 }
 function keepFirstLast(str){
+    if (str.length<4)return str
     return str.slice(0,2)+str.slice(-2)
     
 }
