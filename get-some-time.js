@@ -1,22 +1,20 @@
 function firstDayWeek(week, year) {
-    let dd = new Date(year).getDay()
+    
+    const jan1=new Date(year+'-01-01')
+    let dd = jan1.getDay()
+ 
+    if (dd === 0) dd=7
+    const week1 = new Date(jan1)
+    week1.setDate(jan1.getDate()-(dd-1))
 
-    let d = new Date(year)
-    if (week === 1) {  
-        d.setDate(d.getDate() + 1)
-        //d.setMonth(d.getMonth()+1)
-        return form(d)
+    const result=new Date(week1)
+    result.setDate(week1.getDate()+(week-1)*7)
 
-    }
-    let day = week * 7
-
-   
-    d.setDate(day)
-    if (d.getDay() !== 1) {
-        d.setDate(d.getDate() - d.getDay())
+    if (result.getFullYear()<Number(year)) {
+        return "01-01"+year
     }
 
-    return form(d)
+    return form(result)
 
 
 }
