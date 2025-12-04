@@ -7,6 +7,7 @@ function isWeekend(date){
     
 }
 function isLeapYear(date){
+    date=date.getFullYear()
     return (date%4===0&&date%100!==0)||date%400===0
     
 }
