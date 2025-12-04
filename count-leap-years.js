@@ -1,5 +1,4 @@
-function countLeapYears(){
-   
+function countLeapYears(date){
     let yyyy=date.getFullYear()
     let cont=0
     for (let i=1 ; i<yyyy; i++){
@@ -15,6 +14,4 @@ function countLeapYears(){
         }
     }
     return cont
-
-
 }
