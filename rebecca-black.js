@@ -12,6 +12,7 @@ function isLeapYear(date){
     
 }
 function isLastDayOfMonth(date){
-    
+    month.setDate(date.getDate()+1)
+    return (month.getMonth!==date.getMonth())
 }
-console.log(isFriday(new Date('2014-08-29')));
+console.log(isLastDayOfMonth(new Date('2020-02-29')));
