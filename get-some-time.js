@@ -11,7 +11,7 @@ function firstDayWeek(week, year) {
     result.setDate(week1.getDate()+(week-1)*7)
 
     if (result.getFullYear()<Number(year)) {
-        return "01-01"+year
+        return "01-01-"+year
     }
 
     return form(result)
