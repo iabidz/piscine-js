@@ -73,4 +73,4 @@ function checkIfCOrF(tem) {
 //     { city: 'San Francisco', temperature: ' 84 ° F   ' },
 // ])
 // )
-console.log(upperCasingStates(['alabama', 'new jersey']));
+
