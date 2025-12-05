@@ -21,8 +21,9 @@ function fahrenheitToCelsius(fahrenheit) {
     return fahrenheit.map((f) => fToC(f))
 }
 function fToC(f) {
-    num = f.split("°F")
-    return (Math.floor((num[0] - 32) / (9 / 5)) + '°c')
+    let spl=f.split('°')
+    if (spl[1]==="C")return spl[0]+'°C'
+    return (Math.floor((spl[0] - 32) / (9 / 5)) + '°C')
 }
 
 function trimTemp(obj) {
@@ -35,15 +36,22 @@ function trimTemp(obj) {
 function tempForecasts(arr) {
     return arr.map(obj => {
         obj.temperature=checkIfCOrF(obj.temperature)
-        obj.city=upper(obj.city)
-        obj.state=upper(obj.state)
+         obj.state=upper(obj.state)
         return obj.temperature+" in "+obj.city+", "+obj.state
 
     })
 
 }
 function upper(str){
-    return str[0].toUpperCase() + str.slice(1).toLowerCase()
+    let spl = str.split(" ")
+        let cap1 = []
+
+        for (let j = 0; j < spl.length; j++) {
+            let word = (spl[j][0].toUpperCase()) + (spl[j].slice(1).toLowerCase())
+            cap1.push(word)
+        }
+        cap1 = cap1.join(" ")
+        return cap1 
 }
 
 function checkIfCOrF(tem) {
@@ -67,7 +75,15 @@ function checkIfCOrF(tem) {
 //   { city: 'Los Angeles', temperature: '  101 °F   ' },
 //   { city: 'San Francisco', temperature: ' 84 ° F   ' }
 // ]));
-//console.log(fahrenheitToCelsius(['68', '59', '25']));
+// console.log(fahrenheitToCelsius([
+//     '30°C',
+//     '37°C',
+//     '5°C',
+//     '12°C',
+//     '-13°C',
+//     '21°C',
+//     '-19°C',
+//   ]));
 // console.log(trimTemp([
 //     { city: 'Los Angeles', temperature: '  101 °F   ' },
 //     { city: 'San Francisco', temperature: ' 84 ° F   ' },
