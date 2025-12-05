@@ -3,10 +3,8 @@ function citiesOnly(obj) {
 }
 
 function upperCasingStates(arr) {
-    let cap = []
-
-    for (let i = 0; i < arr.length; i++) {
-        let spl = arr[i].split(" ")
+    return arr.map((i)=>{
+        let spl = i.split(" ")
         let cap1 = []
 
         for (let j = 0; j < spl.length; j++) {
@@ -14,9 +12,10 @@ function upperCasingStates(arr) {
             cap1.push(word)
         }
         cap1 = cap1.join(" ")
-        cap.push(cap1)
-    }
-    return cap
+        return cap1 
+    })
+    
+        
 }
 function fahrenheitToCelsius(fahrenheit) {
     return fahrenheit.map((f) => fToC(f))
@@ -34,8 +33,6 @@ function trimTemp(obj) {
 }
 
 function tempForecasts(arr) {
-   
-
     return arr.map(obj => {
         obj.temperature=checkIfCOrF(obj.temperature)
         obj.city=upper(obj.city)
@@ -76,3 +73,4 @@ function checkIfCOrF(tem) {
 //     { city: 'San Francisco', temperature: ' 84 ° F   ' },
 // ])
 // )
+console.log(upperCasingStates(['alabama', 'new jersey']));
