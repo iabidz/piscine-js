@@ -18,14 +18,18 @@ function filter1DistinctVowel(arr) {
     })
 }
 function multiFilter(arr) {
-    const regexNot = /^[^aeiou]/ig
+    const regexNot = /^[^aeiou]/i
     const regex = /[aeiou]/ig
 
     return arr.filter(obj => {
         let t = false
-        if (new Set(obj.tag.toLowerCase().match(regex)).size === 1) t = true
+        if (new Set(obj.tag.match(regex)).size === 1) t = true
         return obj.capital.length > 7 && regexNot.test(obj.name) && t && obj.region != "South"
     })
 
 
 }
+
+
+
+
