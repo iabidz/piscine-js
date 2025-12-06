@@ -9,11 +9,8 @@ function sumOrMul(arr, num = 0) {
 }
 
 function funcExec(arr,num=0){
-    let cont=0
-    return arr.reduce((a, ) => {
-        cont++
-        if (cont % 2 === 0) return a * b;
-        else return a + b;
+    return arr.reduce((a,b) => {
+       return b(a)
     }, num);
 }
 
