@@ -3,4 +3,3 @@ function ionOut(str){
     const regex=/\w+[t](?=ion)/g;
     return str.match(regex)||[]
 }
-
