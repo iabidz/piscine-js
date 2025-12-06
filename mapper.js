@@ -8,13 +8,15 @@ function map(arr, func) {
     return repons
 }
 function flatMap(arr, func) {
-    let resolt=[]
+    let resolt = []
     for (let i = 0; i < arr.length; i++) {
-       let x= func(arr[i])
-       for (let j =0;j<x.length;j++){
-        resolt.push(x[j])
-       }
+        let x = func(arr[i],)
+        if (Array.isArray(x)) resolt.push(...x)
+        else resolt.push(x)
+
     }
     return resolt
 }
+
+
 
