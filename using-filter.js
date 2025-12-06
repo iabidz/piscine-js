@@ -1,5 +1,5 @@
 function filterShortStateName(arr){
-    return arr.filter((str=> str.length>7))
+    return arr.filter((str=> str.length<7))
 }
 function filterStartVowel(arr){
     const regex=/^\s*[aeiou]/i
@@ -20,11 +20,14 @@ function filter1DistinctVowel(arr){
 
 
 
-console.log(filter1DistinctVowel([ 'Alabama',
-    'Alaska',
-    'Arkansas',
+console.log(filterShortStateName([ 'Alaska',
+    'Hawaii',
+    'Idaho',
+    'Iowa',
     'Kansas',
-    'Maryland',
-    'Mississippi',
-    'New Jersey',
-    'Tennessee',]));
+    'Maine',
+    'Nevada',
+    'Ohio',
+    'Oregon',
+    'Texas',
+    'Utah',]));
