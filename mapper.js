@@ -10,7 +10,7 @@ function map(arr, func) {
 function flatMap(arr, func) {
     let resolt = []
     for (let i = 0; i < arr.length; i++) {
-        let x = func(arr[i],)
+        let x = func(arr[i],i,arr)
         if (Array.isArray(x)) resolt.push(...x)
         else resolt.push(x)
 
