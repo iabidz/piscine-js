@@ -10,8 +10,8 @@ export function getClassical() {
     return [classical, nonClassical]
 }
 export function getActive() {
-    const active = document.body.querySelectorAll('a.classical[data-active="true"]')
-    const nonactive = document.body.querySelectorAll('a.classical[data-active="false"]')
+    const active = document.body.querySelectorAll('a.classical.active')
+    const nonactive = document.body.querySelectorAll('a.classical:not(.active)')
     return [active, nonactive]
 }
 export function getBonannoPisano() {
