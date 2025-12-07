@@ -7,16 +7,16 @@ function map(arr, func) {
     }
     return repons
 }
-function flatMap(arr, func) {
-    let resolt = []
-    for (let i = 0; i < arr.length; i++) {
-        let x = func(arr[i],i,arr)
-        if (Array.isArray(x)) resolt.push(...x)
-        else resolt.push(x)
+    function flatMap(arr, func) {
+        let resolt = []
+        for (let i = 0; i < arr.length; i++) {
+            let x = func(arr[i],i,arr)
+            if (Array.isArray(x)) resolt.push(...x)
+            else resolt.push(x)
 
+        }
+        return resolt
     }
-    return resolt
-}
 
 
 

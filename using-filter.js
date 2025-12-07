@@ -1,6 +1,10 @@
 function filterShortStateName(arr) {
     return arr.filter((str => str.length < 7))
 }
+
+
+console.log(filterShortStateName(['gfmlgg','ddddddd',"ffffffffff"]));
+
 function filterStartVowel(arr) {
     const regex = /^\s*[aeiou]/i
     return arr.filter(str => regex.test(str))
