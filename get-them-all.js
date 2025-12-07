@@ -15,8 +15,8 @@ export function getActive() {
     return [active, nonactive]
 }
 export function getBonannoPisano() {
-    const getBonannoPisano = document.body.querySelectorAll('a.getBonannoPisano')
+    const getBonannoPisano = document.getElementById('getBonannoPisano')
     const active = document.body.querySelectorAll('a.classical.active')
-    return []
+    return [getBonannoPisano,active]
 
 }
