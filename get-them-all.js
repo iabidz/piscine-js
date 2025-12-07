@@ -1,9 +1,9 @@
 function getArchitects() {
-    const a = document.getElementsByTagName("a")
+    const a = document.querySelectorAll("*")
     const architects = [];
     const nonArchitects = [];
     for (let p of a){
-        if (p.classe==="classical"){
+        if (p.tag==="a"){
             architects.push(p)
         }else{
             nonArchitects.push(p)
