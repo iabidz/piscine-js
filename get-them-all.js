@@ -3,7 +3,7 @@ function getArchitects() {
     const architects = [];
     const nonArchitects = [];
     for (let p of a){
-        if (p.tag==="a"){
+        if (p.tagName==="a"){
             architects.push(p)
         }else{
             nonArchitects.push(p)
