@@ -9,7 +9,7 @@ export function build(x) {
     ttt.id = "brick-" + count
     document.body.appendChild(ttt)
     if (count % 3 === 2) {
-      ttt.setAttribute('foundation', 'true')
+      ttt.setAttribute('data-foundation', 'true')
     }
 
     count++
