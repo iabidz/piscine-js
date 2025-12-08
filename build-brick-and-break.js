@@ -14,7 +14,7 @@ export function build(x) {
 
     count++
 
-  }, 1)
+  }, 100)
 }
 export function repair(...IDs) {
   for (let i = 0; i < IDs.length; i++) {
