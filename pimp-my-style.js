@@ -17,32 +17,29 @@
 ]
 
   let i = 0
- let updwn=false
+ let up=true
  //const classs = ['one', 'two', 'three', 'four', 'five', 'six', 'seven', 'eight', 'nine']
 export function pimp() {
 
-   console.log(updwn);
+   console.log(i,!up);
+   console.log(i,up);
    const button = document.getElementsByClassName('button')[0]
-    if (i === classs.length) {
-        
-        updwn=false
-        
-    }else if (i<0){
-        
-        updwn=true
-
-    }
-    if(updwn){
+    if(up){
         button.classList.add(classs[i])
-        if(i===classs.length-1)button.classList.add('unpimp')
-
-       
+        if(i===classs.length-1){
+            button.classList.add('unpimp')
+            up=false
+        }
         i++
-    }else{
+    }
+    if(!up){
         button.classList.remove(classs[i])
-         if (i==0)button.classList.remove('unpimp')
+         if (i===0){
+            button.classList.remove('unpimp')
+            up=true
+         }
         i--
     } 
     
-    
+
 }
