@@ -19,10 +19,13 @@ function fusion(obj1, obj2) {
         }
     }
     for (let key in obj2){
-        if (!key in obj2){
+        if (!(key in obj1)){
             resolt[key]=obj2[key]
         }
     }
     return resolt
 }
-console.log(fusion({ nbr: 0 }, { nbr: 23 }))
+// console.log(fusion(
+//       { arr: [], arr1: [1] },
+//       { arr: [12, 3], arr1: [2, 3], arr2: ['2', '1'] }
+//     ))
