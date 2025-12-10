@@ -14,7 +14,7 @@ function mapValues(obj, func) {
     }
     return resolt
 }
-function reduceValues(obj, func, acc) {
+function reduceValues(obj, func, acc=0) {
     let result;
     for (let key in obj) {
         if (result === undefined) {
