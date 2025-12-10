@@ -11,18 +11,24 @@ function mapKeys(obj, func) {
     let result = {}
     for (let key in obj) {
 
-        result[func(key)] = obj[func(key)]
+        result[func(key)] = obj[key]
     }
     return result
 }
 function reduceKeys(obj, func, acc) {
-    let result;
-    for (let key in obj) {
-        if (result === undefined) {
-            result = func(acc, key)
-        } else {
+    let result = "";
+    let a = false
 
-            result += func(result, key)
+    if (acc !== undefined) {
+        result = acc
+        a = true
+    }
+    for (let key in obj) {
+        if (!a) {
+            result = key
+            a = true
+        } else {
+            result = func(result, key)
         }
     }
     return result
