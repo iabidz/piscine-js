@@ -18,7 +18,7 @@ function reduceValues(obj, func, acc=0) {
     let result;
     for (let key in obj) {
         if (result === undefined) {
-            result = nc(acc, obj[key])
+            result = func(acc, obj[key])
         } else {
 
             result = func(result, obj[key])
@@ -26,6 +26,6 @@ function reduceValues(obj, func, acc=0) {
     }
     return result
 }
-console.log(reduceValues());
+
 
 
