@@ -10,9 +10,17 @@ function throttle(func, wait = 0){
     }
 }
 
-function opThrottle(func,wait,{trailing,leading}={}){
-    let id;
-    return function(...arg){
-        
+function opThrottle(func,wait,obj={}){
+    let leading = obj.leading || false
+    let trailing = obj.leading||false
+    let id
+    return function (...arg) {
+        if (!id) {
+            if (leading) func(...arg)
+            id = setTimeout(() => {
+                if (!leading)func(...arg)
+                id = null
+            }, wait)
+        }
     }
 }
