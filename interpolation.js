@@ -5,8 +5,8 @@ function interpolation(step, start, end, callback, duration) {
 
     for (let i = 1; i < step; i++) {
 
-        setInterval(() => {
-            let x = start+increment * i-1
+        setTimeout(() => {
+            let x = start+increment * (i-1)
             let y = delay * i
             callback([x, y])
         }, delay*i)
