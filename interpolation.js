@@ -3,7 +3,7 @@ function interpolation(step, start, end, callback, duration) {
     let increment = (end - start) / step
     let delay = duration / step
 
-    for (let i = 1; i < step; i++) {
+    for (let i = 1; i <= step; i++) {
 
         setTimeout(() => {
             let x = start+increment * (i-1)
@@ -12,4 +12,3 @@ function interpolation(step, start, end, callback, duration) {
         }, delay*i)
     }
 }
-//console.log(interpolation({ step: 5, start: 0, end: 4, duration: 50 }));
